@@ -11,7 +11,7 @@
  <p>Current Server Date &amp; Time: <strong><%= new Date() %></strong></p>
  <hr>
  <%-- Simple HTML form submitting back to the same page --%>
- <form action="greeting.jsp" method="POST">
+ <form action="greetings.jsp" method="POST">
  <label for="username">Enter your name:</label>
  <input type="text" id="username" name="username" required>
  <input type="submit" value="Greet Me">
